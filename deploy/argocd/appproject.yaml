@@ -6,7 +6,7 @@ metadata:
 spec:
   description: SprintBoard GitOps project
   sourceRepos:
-    - https://github.com/mariakoneva1/vot-project-iren-mariq.git
+    - https://github.com/mariakoneva1/maria-iren-vot-project.git
   destinations:
     - namespace: sprintboard
       server: https://kubernetes.default.svc

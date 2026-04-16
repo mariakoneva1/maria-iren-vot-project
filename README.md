@@ -19,7 +19,7 @@ The application itself manages tasks across `TODO`, `DOING`, and `DONE` columns.
 The project is already a Git repository. To attach it to GitHub and push it:
 
 ```bash
-git remote add origin https://github.com/<your-user>/<your-repo>.git
+git remote add origin https://github.com/mariakoneva1/maria-iren-vot-project.git
 git add .
 git commit -m "Initial DevOps delivery"
 git push -u origin main
@@ -93,7 +93,7 @@ Example (Linux / macOS):
 
 ```bash
 ./scripts/bootstrap-cluster.sh \
-  --gitops-repo-url "https://github.com/<your-user>/<your-repo>.git" \
+  --gitops-repo-url "https://github.com/mariakoneva1/maria-iren-vot-project.git" \
   --dockerhub-username "<dockerhub-user>" \
   --dockerhub-token "<dockerhub-token>" \
   --notification-webhook-url "https://hooks.example.com/devops" \
@@ -104,7 +104,7 @@ Example (Windows):
 
 ```powershell
 .\scripts\bootstrap-cluster.ps1 `
-  -GitOpsRepoUrl "https://github.com/<your-user>/<your-repo>.git" `
+  -GitOpsRepoUrl "https://github.com/mariakoneva1/maria-iren-vot-project.git" `
   -DockerHubUsername "<dockerhub-user>" `
   -DockerHubToken "<dockerhub-token>" `
   -NotificationWebhookUrl "https://hooks.example.com/devops" `
